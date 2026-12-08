@@ -24,9 +24,9 @@ Iteration 1
 - Repeat steps 1-3 until an iteration ends without swapping any two numbers.
 
 <div>  
-<img src="[https://media.geeksforgeeks.org/wp-content/uploads/20240925153535/bubble-sort-1.webp](https://media.geeksforgeeks.org/wp-content/uploads/20240925153535/bubble-sort-1.webp)">  
+<img src="https://media.geeksforgeeks.org/wp-content/uploads/20240925153535/bubble-sort-1.webp">  
 <img src="https://media.geeksforgeeks.org/wp-content/uploads/20240925153536/bubble-sort-2.webp">  
-<img src="[https://media.geeksforgeeks.org/wp-content/uploads/20240925153536/bubble-sort-3.webp](https://media.geeksforgeeks.org/wp-content/uploads/20240925153536/bubble-sort-3.webp)">  
+<img src="https://media.geeksforgeeks.org/wp-content/uploads/20240925153536/bubble-sort-3.webp">  
 </div>
 
 <p><form> <label class="python-label">PYTHON CODE</label><textarea id="code-0" class="python-code"># Optimized Python program for implementation of Bubble Sort  
@@ -176,8 +176,8 @@ Iteration 0
 <div>  
 <img src="https://media.geeksforgeeks.org/wp-content/uploads/20250923102849301345/420046649.webp">  
 <img src="https://media.geeksforgeeks.org/wp-content/uploads/20250923102849111197/420046650.webp">  
-<img src="[https://media.geeksforgeeks.org/wp-content/uploads/20250923102848872960/420046651.webp](https://media.geeksforgeeks.org/wp-content/uploads/20250923102848872960/420046651.webp)">  
-<img src="[https://media.geeksforgeeks.org/wp-content/uploads/20250923102849544932/420046652.webp](https://media.geeksforgeeks.org/wp-content/uploads/20250923102849544932/420046652.webp)">  
+<img src="https://media.geeksforgeeks.org/wp-content/uploads/20250923102848872960/420046651.webp">  
+<img src="https://media.geeksforgeeks.org/wp-content/uploads/20250923102849544932/420046652.webp">  
 </div>  
 <p><form> <label class="python-label">PYTHON CODE</label><textarea id="code-3" class="python-code">
 def merge(arr, left, mid, right):  
@@ -250,7 +250,7 @@ Iteration 0
 <img src="https://media.geeksforgeeks.org/wp-content/uploads/20241220154252629076/quick-sort-3-1.png">  
 <img src="https://media.geeksforgeeks.org/wp-content/uploads/20241111171209255614/quick-sort-4.webp">  
 <img src="https://media.geeksforgeeks.org/wp-content/uploads/20241213175652062597/quick-sort.png">  
-<img src="[https://media.geeksforgeeks.org/wp-content/uploads/20241111171209465155/quick-sort-6.webp](https://media.geeksforgeeks.org/wp-content/uploads/20241111171209465155/quick-sort-6.webp)">  
+<img src="https://media.geeksforgeeks.org/wp-content/uploads/20241111171209465155/quick-sort-6.webp">  
 </div>  
 <p><form> <label class="python-label">PYTHON CODE</label><textarea id="code-4" class="python-code">
 # partition function  
@@ -300,6 +300,7 @@ if __name__ == "__main__":
 
 
 <h3>Sources</h3>  
-<p class = "source" >"[Sorting Algorithms - GeeksforGeeks](https://www.geeksforgeeks.org/dsa/sorting-algorithms/)</p>
+
+[Sorting Algorithms - GeeksforGeeks](https://www.geeksforgeeks.org/dsa/sorting-algorithms/)
 
 
