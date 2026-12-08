@@ -1,10 +1,10 @@
 +++
 title="Analysis of Algorithms"
-weight=2
+weight=1
 [extra]
 author="Maxene Tano"
 +++
-<h1>Introduction to Algorithms</h1>  
+<h2>Introduction to Algorithms</h2>  
 <h3> Algorithm vs. Program </h3>  
 <p style = "text-align:left-align"> <em></em>Algorithm<em></em> - finite and language-independent sequence of step-by-step instructions to solve a problem </p>  
 <p style = "text-align:left-align"> <em></em>Program<em></em> - implementation of an algorithm in a specific language, which has syntax, compilers, etc.
@@ -24,7 +24,7 @@ author="Maxene Tano"
 
 <p style = "text-align:left-align"> 2. <em></em>Post<em></em><em>eriori</em> - Empirical measurement of actual execution time (wall-clock/CPU time) and memory usage after coding and running the algorithm on specific hardware and test datasets </p>
 
-<h1>Introduction to Growth Rate</h1>  
+<h2>Introduction to Growth Rate</h2>  
 <p style = "text-align:left-align"> Evaluating an algorithm on a single input size is not enough, because performance can shift significantly as input size scales. </p>
 <table>
     <thead>
@@ -65,7 +65,7 @@ author="Maxene Tano"
 
 
 
-<h1>(Tentative header cuz idrk what to classify these as (?)) Resource Metrics, Input Scenarios & Cost-Averaging Methods</h1>  
+<h2>Resource Metrics, Input Scenarios & Cost-Averaging Methods</h2>  
 <h3> Time and Space Complexity </h3>  
 <p style = "text-align:left-align"> <em></em>Time Complexity<em></em> - time it takes an algorithm’s operations (assignments, comparisons, arithmetic, array accesses, etc.) to run as a function of the length of the input $n$ </p>  
 <p style = "text-align:left-align"> <em></em>Space Complexity<em></em> - memory required by the algorithm to solve given problem, which has a <em></em>fixed part<em></em>, which is independent of the input size, and a <em></em>variable part<em></em>, which is dependent on the input size </p>
@@ -81,7 +81,7 @@ author="Maxene Tano"
 <p style = "text-align:left-align"> 2. Accounting Method - assigns an amortized cost to each operation; excess over actual cost is stored as credit on elements to pay for later expensive operations (keeping credit non-negative)  
 </p> 3. Potential Method - potential $\Phi(D_i)$ of data structure state $D_i$, with amortized cost $\hat{c}_i = c_i + \Phi(D_i) - \Phi(D_{i-1})$.
 
-<h1>References</h1>  
+<h2>References</h2>  
 <p class = "source" > GeeksforGeeks. (2026, January 29). Worst, average and best case analysis of algorithms. GeeksforGeeks. https://www.geeksforgeeks.org/dsa/worst-average-and-best-case-analysis-of-algorithms/ </p>  
 <p class = "source" > GeeksforGeeks. (2026b, February 25). Introduction to amortized analysis. GeeksforGeeks. https://www.geeksforgeeks.org/dsa/introduction-to-amortized-analysis/ </p>  
 <p class = "source" > GeeksforGeeks. (2025, July 31). Time and space complexity. GeeksforGeeks. https://www.geeksforgeeks.org/dsa/time-complexity-and-space-complexity/ </p>  
