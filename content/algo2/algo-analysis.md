@@ -32,7 +32,6 @@ author="Maxene Tano"
             <th>Complexity Class</th>
             <th>Name</th>
         </tr>
-        
     </thead>
     <tr>
         <td>1</td>
