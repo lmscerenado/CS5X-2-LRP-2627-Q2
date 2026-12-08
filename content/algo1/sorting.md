@@ -231,7 +231,7 @@ if __name__ == "__main__":
     print()
 </textarea><br /> <button type="button" onclick="runit('code-3')" class="btn btn-success">Run</button> </form> </p>
 
-<p style = "text-align:justify">Regardless of best-case or worst-case scenarios, this algorithm runs at $O(nlog n)$, making it especially efficient for sorting larger lists.</p>
+<p style = "text-align:justify">Regardless of best-case or worst-case scenarios, this algorithm runs at $O(n\log n)$, making it especially efficient for sorting larger lists.</p>
 
 <h2><p style = "text-align:center">Quick Sort</p></h2>  
 <p style = "text-align:justify">Like Merge Sort, this is also a “Divide and Conquer” algorithm. But unlike Merge Sort where they simply divide the list at the center, Quick Sort chooses a <strong>pivot</strong> and reorders the list such that all numbers that are greater than the pivot are moved to the right of the pivot, and all numbers less than the pivot are moved to the left. This same process is then repeated to the two partitions recursively until the list is sorted.</p>
@@ -291,7 +291,7 @@ if __name__ == "__main__":
         print(val, end=" ")
 </textarea><br /> <button type="button" onclick="runit('code-4')" class="btn btn-success">Run</button> </form> </p>
 
-<p style = "text-align:justify">On average this algorithm runs at $O(nlog n)$ time complexity. On the best-case scenario, where each pivot chosen divides each sublist perfectly in half, it still runs $O(nlog n)$. For the worst case scenario, where each pivot chosen for a sublist is either the least or the greatest in the sublist, the algorithm will act like a Selection Sort algorithm and run at $O({n}^{2})$ time.</p>
+<p style = "text-align:justify">On average this algorithm runs at $O(n\log n)$ time complexity. On the best-case scenario, where each pivot chosen divides each sublist perfectly in half, it still runs $O(n\log n)$. For the worst case scenario, where each pivot chosen for a sublist is either the least or the greatest in the sublist, the algorithm will act like a Selection Sort algorithm and run at $O({n}^{2})$ time.</p>
 
 <h2><p style = "text-align:center">Timsort</p></h2>  
 <p style = "text-align:justify">This is one of the most optimal algorithms in the list. It sorts lists by combining two sorting algorithms: for smaller lists, it will use the Insertion Sort algorithm, whilst for larger lists, it will use Merge Sort. </p>
