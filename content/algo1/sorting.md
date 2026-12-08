@@ -233,7 +233,7 @@ if __name__ == "__main__":
 
 <p style = "text-align:justify">Regardless of best-case or worst-case scenarios, this algorithm runs at $O(nlog n)$, making it especially efficient for sorting larger lists.</p>
 
-<h2><p style = "text-align:center">Quick Sor</p>t</h2>  
+<h2><p style = "text-align:center">Quick Sort</p></h2>  
 <p style = "text-align:justify">Like Merge Sort, this is also a “Divide and Conquer” algorithm. But unlike Merge Sort where they simply divide the list at the center, Quick Sort chooses a <strong>pivot</strong> and reorders the list such that all numbers that are greater than the pivot are moved to the right of the pivot, and all numbers less than the pivot are moved to the left. This same process is then repeated to the two partitions recursively until the list is sorted.</p>
 
 Iteration 0
