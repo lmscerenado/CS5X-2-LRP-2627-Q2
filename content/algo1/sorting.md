@@ -32,14 +32,11 @@ Iteration 1
 <p><form> <label class="python-label">PYTHON CODE</label><textarea id="code-0" class="python-code"># Optimized Python program for implementation of Bubble Sort  
 def bubbleSort(arr):  
     n = len(arr)  
-      
     # Traverse through all array elements  
     for i in range(n):  
         swapped = False
-
         # Last i elements are already in place  
         for j in range(0, n-i-1):
-
             # Traverse the array from 0 to n-i-1  
             # Swap if the element found is greater  
             # than the next element  
@@ -48,13 +45,10 @@ def bubbleSort(arr):
                 swapped = True  
         if (swapped == False):  
             break
-
 # Driver code to test above  
 if __name__ == "__main__":  
     arr = [64, 34, 25, 12, 22, 11, 90]
-
     bubbleSort(arr)
-
     print("Sorted array:")  
     for i in range(len(arr)):  
         print("%d" % arr[i], end=" ") 
@@ -96,19 +90,15 @@ Iteration 2
 def selectionSort(arr):  
     n = len(arr)  
     for i in range(n - 1):  
-        
         # Assume the current position holds  
         # the minimum element  
         min_idx = i  
-          
         # Iterate through the unsorted portion  
         # to find the actual minimum  
         for j in range(i + 1, n):  
             if arr[j] < arr[min_idx]:  
-                
                 # Update min_idx if a smaller element is found  
                 min_idx = j  
-          
         # Move minimum element to its  
         # correct position  
         arr[i], arr[min_idx] = arr[min_idx], arr[i]
@@ -120,12 +110,9 @@ def printArray(arr):
 
 if __name__ == "__main__":  
     arr = [64, 25, 12, 22, 11]  
-      
     print("Original array: ", end="")  
     print_array(arr)  
-      
     selection_sort(arr)  
-      
     print("Sorted array: ", end="")  
     print_array(arr)
 </textarea><br /> <button type="button" onclick="runit('code-1')" class="btn btn-success">Run</button> </form> </p>  
@@ -161,17 +148,13 @@ def insertionSort(arr):
     for i in range(1, n):  
         key = arr[i]  
         j = i - 1
-
         # Move elements of arr[0..i-1] that are greater than key ahead  
         while j >= 0 and arr[j] > key:  
             arr[j + 1] = arr[j]  
             j -= 1
-
         arr[j + 1] = key
-
 if __name__ == "__main__":  
     arr = [12, 11, 13, 5, 6]
-
     insertionSort(arr)  
     print(*arr)
 </textarea><br /> <button type="button" onclick="runit('code-2')" class="btn btn-success">Run</button> </form> </p>
@@ -200,21 +183,17 @@ Iteration 0
 def merge(arr, left, mid, right):  
     n1 = mid - left + 1  
     n2 = right - mid
-
     # Create temp arrays  
     L = [0] * n1  
     R = [0] * n2
-
     # Copy data to temp arrays L[] and R[]  
     for i in range(n1):  
         L[i] = arr[left + i]  
     for j in range(n2):  
         R[j] = arr[mid + 1 + j]  
-          
     i = 0    
     j = 0    
     k = left  
-
     # Merge the temp arrays back  
     # into arr[left..right]  
     while i < n1 and j < n2:  
@@ -225,33 +204,27 @@ def merge(arr, left, mid, right):
             arr[k] = R[j]  
             j += 1  
         k += 1
-
     # Copy the remaining elements of L[],  
     # if there are any  
     while i < n1:  
         arr[k] = L[i]  
         i += 1  
         k += 1
-
     # Copy the remaining elements of R[],   
     # if there are any  
     while j < n2:  
         arr[k] = R[j]  
         j += 1  
         k += 1
-
 def mergeSort(arr, left, right):  
     if left < right:  
         mid = (left + right) // 2
-
         mergeSort(arr, left, mid)  
         mergeSort(arr, mid + 1, right)  
         merge(arr, left, mid, right)
-
 # Driver code  
 if __name__ == "__main__":  
     arr = [38, 27, 43, 10]  
-     
     mergeSort(arr, 0, len(arr) - 1)  
     for i in arr:  
         print(i, end=" ")  
@@ -281,15 +254,12 @@ Iteration 0
 </div>  
 <p><form> <label class="python-label">PYTHON CODE</label><textarea id="code-4" class="python-code">
 # partition function  
-def partition(arr, low, high):  
-      
+def partition(arr, low, high):
     # choose the pivot  
     pivot = arr[high]  
-      
     # index of smaller element and indicates   
     # the right position of pivot found so far  
     i = low - 1  
-      
     # traverse arr[low..high] and move all smaller  
     # elements to the left side. Elements from low to   
     # i are smaller after every iteration  
@@ -297,34 +267,26 @@ def partition(arr, low, high):
         if arr[j] < pivot:  
             i += 1  
             swap(arr, i, j)  
-      
     # move pivot after smaller elements and  
     # return its position  
     swap(arr, i + 1, high)  
     return i + 1
-
 # swap function  
 def swap(arr, i, j):  
     arr[i], arr[j] = arr[j], arr[i]
-
 # the QuickSort function implementation  
 def quickSort(arr, low, high):  
-    if low < high:  
-          
+    if low < high:
         # pi is the partition return index of pivot  
         pi = partition(arr, low, high)  
-          
         # recursion calls for smaller elements  
         # and greater or equals elements  
         quickSort(arr, low, pi - 1)  
         quickSort(arr, pi + 1, high)
-
 if __name__ == "__main__":  
     arr = [10, 7, 8, 9, 1, 5]  
     n = len(arr)
-
     quickSort(arr, 0, n - 1)  
-      
     for val in arr:  
         print(val, end=" ")
 </textarea><br /> <button type="button" onclick="runit('code-4')" class="btn btn-success">Run</button> </form> </p>
