@@ -1,5 +1,5 @@
 +++
-title="Asymptotic Analysis"
+title="Analysis of Algorithms"
 weight=2
 [extra]
 author="Maxene Tano"
