@@ -1,6 +1,6 @@
 +++
 title="Stacks, Queues, and How to Use Them"
-weight=1
+weight=2
 [extra]
 author="Byron Mikhail Bautista"
 +++
