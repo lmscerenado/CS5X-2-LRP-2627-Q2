@@ -5,7 +5,7 @@ weight=3
 author="Ceph Sangalang"
 +++
 <caption>NOTE: all the images and code used in this study guide was taken from the GeeksForGeeks website</caption>  
-<h1><p style = "text-align:center">Sorting Algorithms</p></h1>  
+
 <p style = "text-align:justify">This section will discuss the different types of algorithms used to sort a given list of numbers and when to use them.   
 For the sake of unity, all sorting algorithms will be discussed in terms of sorting numbers in <em></em>increasing order.<em></em></p>
 
