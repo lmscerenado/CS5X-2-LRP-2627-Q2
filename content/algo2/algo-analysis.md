@@ -38,7 +38,7 @@ author="Maxene Tano"
         <td>Constant</td>
     </tr>
     <tr>
-        <td>$log n$</td>
+        <td>$\log n$</td>
         <td>Logarithmic </td>
     </tr>
     <tr>
