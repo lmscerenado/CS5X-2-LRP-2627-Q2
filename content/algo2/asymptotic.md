@@ -12,7 +12,7 @@ author="Lawrence Cereñado"
 
 <h2>Asymptotic Notations</h2>
 
-<h2>Big O notation</h2>
+<h3>Big O notation</h3>
 <p style = "text-align:left-align"> Given two functions $f(n)$ and $g(n)$, $f(n) \subset O(g(n))$ if there exists positive constants $c$ and $n_0$ wherein: </p> 
 
 $$0\le f(n) \le cg(n), \ \forall n \ge n_0$$
@@ -22,7 +22,7 @@ $$0\le f(n) \le cg(n), \ \forall n \ge n_0$$
 <p style = "text-align:left-align"> Here’s a visual: </p>
 
 
-<img src = "https://mathematicalcoder.github.io/CS5X-2-LRP-2627-Q2/images/asymptotic-analysis1.png">
+<img src = "pic1.png">
 
 
 
@@ -35,7 +35,7 @@ $$0\le f(n) \le cg(n), \ \forall n \ge n_0$$
 <p style = "text-align:left-align"> Yes this is true. Choose $c=1$ and $n_0=2$. At $n=2$: </p>
 
 <p style = "text-align:left-align"> $f(2) = 8+27 = 35$ and $g(2) = 2+33 =35$. So $f(2)\ge g(2)$. Since $n^3$ grows way faster than $n$, for all $n>2$, $cg(n) > f(n)$. We can also visualize this here: </p> 
-<img src = "https://mathematicalcoder.github.io/CS5X-2-LRP-2627-Q2/images/asymptotic-analysis2.png">
+<img src = "pic2.png">
 
 
 
@@ -44,10 +44,10 @@ $$0\le f(n) \le cg(n), \ \forall n \ge n_0$$
 <p style = "text-align:left-align"> <em>Example 2.</em> </p> 
 <p style = "text-align:left-align"> Given: $f(n)=\log(n)$, and $g(n)=\log_3 (2n) - 1$, determine whether $f(n) \subset O(g(n))$. </p> 
 
-<img src = "https://mathematicalcoder.github.io/CS5X-2-LRP-2627-Q2/images/asymptotic-analysis3.png">
+<img src = "pic3.png">
 
 <p style = "text-align:left-align"> Choose $c=1$ and $n_0$ being some value (approximately 2.17). When we graph the two functions, $f$ and $g$, we see that at $n=n_0$ and all n values after it, that $f(n) \ge g(n)$. Thus, we can say that $f(n) \subset O(g(n))$. In this sense, $g(n)$ serves as an upper bound for $f(n)$. </p> 
-<h2>Big Ω notation</h2>
+<h3>Big Ω notation</h3>
 
 <p style = "text-align:left-align"> Given two functions $f(n)$ and $g(n)$, $f(n) \subset \Omega(g(n))$ if there exists positive constants $c$ and $n_0$ wherein: </p> 
 
@@ -55,13 +55,13 @@ $$0\le cg(n) \le f(n), \ \forall n \ge n_0$$
 
 <p style = "text-align:left-align"> Intuitively, this means that eventually, there will be a size ($n_0$) wherein for all size values greater than or equal to it, $f(n)$ will always be greater than or equal to $cg(n)$ for some constant $c$. </p>
 
-<p style = "text-align:left-align"> Here’s a visual example, where $f(n)=x+2$ and $g(n) = $\log (2x) + 3 $</p>
+<p style = "text-align:left-align"> Here’s a visual example, where $f(n)=n+2$ and $g(n) = \log(2n) + 3 $</p>
 
-<img src = "https://mathematicalcoder.github.io/CS5X-2-LRP-2627-Q2/images/asymptotic-analysis4.png">
+<img src = "pic4.png">
 
-<p style = "text-align:left-align"> For some constant $c$ (in this case we let it be equal to 1), at the n-value $n_0$ (approximately 1.47), and for all after n-values after it, $cg(n) le f(n)$, serving as a “lower bound” for f(n), and we can conclude that $f(n) \subset \Omega(g(n))$. </p>
+<p style = "text-align:left-align"> For some constant $c$ (in this case we let it be equal to 1), at the n-value $n_0$ (approximately 1.47), and for all after n-values after it, $cg(n) \le f(n)$, serving as a “lower bound” for f(n), and we can conclude that $f(n) \subset \Omega(g(n))$. </p>
 
-<h2>Big θ notation</h2>
+<h3>Big θ notation</h3>
 
 <p style = "text-align:left-align"> Given two functions $f(n)$ and $g(n)$, $f(n) \subset \Theta(g(n))$ if there exists positive constants $c_1, c_2$ and $n_0$ wherein: </p> 
 
@@ -69,9 +69,9 @@ $$c_1g(n) \le f(n) \le c_2 g(n), \ \forall n \ge n_0$$
 
 <p style = "text-align:left-align"> Intuitively, this means that eventually, there will be a size ($n_0$) wherein for all size values greater than it, $f(n)$ will always be greater than $c_1g(n)$ but always lesser than $c_2g(n)$. </p>
 
-<p style = "text-align:left-align"> For example, given the function: $f(n)=(n-1)^3+1$ and $g(x)=(n-1)^3$, if we want to show that $f(n) \subset theta g(n)$, we can pick $c_1=1$ and $c_2=2$, and we see that at $n_0=2$, the inequality is satisfied. In simpler terms, for all values after $n_0$, f(n) is in between $c_1g(n)$ and $c_2g(n)$. </p> 
+<p style = "text-align:left-align"> For example, given the function: $f(n)=(n-1)^3+1$ and $g(x)=(n-1)^3$, if we want to show that $f(n) \subset \theta g(n)$, we can pick $c_1=1$ and $c_2=2$, and we see that at $n_0=2$, the inequality is satisfied. In simpler terms, for all values after $n_0$, f(n) is in between $c_1g(n)$ and $c_2g(n)$. </p> 
 
-<img src = "https://mathematicalcoder.github.io/CS5X-2-LRP-2627-Q2/images/asymptotic-analysis5.png">
+<img src = "pic5.png">
 
 
 <h2>Growth of Functions, Running Times as Sets</h2>
@@ -86,7 +86,7 @@ $$c_1g(n) \le f(n) \le c_2 g(n), \ \forall n \ge n_0$$
 
 <p style = "text-align:left-align"> For example, all functions which grow quadratically, like $67n^2+120$, $n^2+100$ or $300n^2$ belong to the set of functions where $f(n) \subset O(n^2)$. Here are some common growths of functions, visualized.</p> 
 
-<img src = "https://mathematicalcoder.github.io/CS5X-2-LRP-2627-Q2/images/asymptotic-analysis6.png">
+<img src = "pic6.png">
 
 
 <p style = "text-align:left-align"> Observe that growth of functions like polynomial growths, exponential growths, and factorial growths grow way faster than logarithmic or linear growths. Order of growths can also be referred to as “time complexity” or the “space complexity” of the algorithm based on what we’re analyzing. </p> 
